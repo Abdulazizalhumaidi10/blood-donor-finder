@@ -1,0 +1,249 @@
+/* إعدادات عامة */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+/* الهيدر */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 28px;
+    background: darkred;     /* بدل #b02029 */
+    color: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav a {
+    color: mistyrose;        /* بدل #ffecec */
+    text-decoration: none;
+    margin-left: 14px;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* قسم الهيرو */
+.hero {
+    display: flex;
+    min-height: 100vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding: 50px 35px;
+    background: lavenderblush;    /* بدل #fde5e5 */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+    color: darkred;
+}
+
+.hero-text p {
+    margin: 0;
+    font-size: 15px;
+    color: dimgray;
+    line-height: 1.6;
+}
+
+/* الأزرار */
+.hero-buttons {
+    margin-top: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+.btn.main {
+    background: darkred;
+    color: white;
+}
+
+.btn.ghost {
+    border: 1px solid darkred;
+    color: darkred;
+    background: transparent;
+}
+
+/* خلفية الصورة */
+.hero-image {
+    flex: 1;
+    background: url("blood-bg.png") center/cover no-repeat;
+}
+
+/* الفوتر */
+.footer {
+    text-align: center;
+    padding: 8px 0;
+    font-size: 13px;
+    color: gray;
+    background: whitesmoke;
+}
+
+/* للجوال */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+    }
+    .hero-image {
+        height: 220px;
+    }
+}
+
+/* صفحة Find Donor */
+body.find-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: url("donor.png") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* مربع البحث */
+.find-box {
+    background: rgba(255, 255, 255, 0.85); /* أبيض شفاف */
+    padding: 20px 25px;
+    border-radius: 8px;
+    max-width: 450px;
+    width: 90%;
+}
+
+.find-box h2 {
+    margin-top: 0;
+    color: darkred;
+}
+
+.find-box label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.find-box input[type="text"],
+.find-box select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+/* جدول النتائج */
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.result-table th,
+.result-table td {
+    border: 1px solid lightgray;
+    padding: 6px;
+    text-align: left;
+}
+
+
+/* خلفية صفحة Become a Donor */
+body.donor-page {
+    margin: 0;
+    min-height: 100vh;
+    background: url("donor.png") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* عنوان الصفحة */
+.page-title {
+    margin-top: 25px;
+    color: white;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* صندوق إدخال البيانات */
+.donor-box {
+    background: rgba(255,255,255,0.85);
+    padding: 20px 25px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 450px;
+    margin-top: 20px;
+}
+
+.donor-box label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.donor-box input,
+.donor-box select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+/* ===== About Page ===== */
+body.about-page {
+    margin: 0;
+    min-height: 100vh;
+
+    /* الخلفية */
+    background-image: url("about.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* صندوق النص */
+.about-box {
+    background: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.about-box h2 {
+    color: darkred;
+    margin-top: 0;
+}
+
+.about-box p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.about-box ul {
+    padding-left: 20px;
+}
+
+.success { color: green; font-weight: bold; }
+.error { color: darkred; font-weight: bold; }
+
+
+
+
